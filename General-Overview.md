@@ -20,3 +20,52 @@ If Enabled, it will place Posts only on the selected vertices of the Vertex Grou
 ### Vertex Selection:
 Field where the vertex group can be chosen
 
+### Size:
+Overall width and depth of the Posts.
+
+### Bevel:
+Amount of bevel applied to the Posts.
+
+## Beams
+
+<img width="401" height="291" alt="image" src="https://github.com/user-attachments/assets/3d98ee62-a07b-4131-b067-15c4f271b30f" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
