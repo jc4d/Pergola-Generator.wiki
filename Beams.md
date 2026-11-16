@@ -42,6 +42,7 @@ The Scale parameter offers additional control over the scale of the Custom Ends 
 ## Custom End Detail TIP
 The origin of the Custom Detail Mesh Object has to be at the **back center** of the mesh and the **end face should be removed** to warranty a good merge between the custom object with the Beam.
 Example of a good Custom Detail Mesh Object and orientation.
+
 <img width="752" height="738" alt="image" src="https://github.com/user-attachments/assets/81db9a39-0480-411d-b9ee-02b02ddaa754" />
 
 
