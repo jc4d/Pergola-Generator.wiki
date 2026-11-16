@@ -4,3 +4,35 @@
 ### Run Direction
 Axis Direction where the Beams will run.
 
+### Hide Perimeter Beams
+If enabled it will disable Perimeter Beams.
+
+### Hide Interior Beams
+If enabled it will disable Interior Beams.
+
+### Width
+Beams Profile Width.
+
+### Height
+Beams Profile Height.
+
+### Bevel
+Beams Bevel Distance.
+
+### Vertical Offset
+Vertical Offset of the Beams.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
